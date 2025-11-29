@@ -1,0 +1,6 @@
+.venv
+.env
+*.pyc
+*.mp3
+*.mp4
+*.vtt
